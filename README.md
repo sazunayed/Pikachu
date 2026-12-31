@@ -1,4 +1,4 @@
-# Sazun
+# Pikachu
 
 A voice AI butler with a British attitude. Talk to it, and it browses the web, searches, clicks and types for you.
 
