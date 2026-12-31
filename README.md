@@ -1,7 +1,3 @@
-<a href="https://livekit.io/">
-  <img src="./.github/assets/livekit-mark.png" alt="LiveKit logo" width="100" height="100">
-</a>
-
 # Pikachu voice agent
 
 Pikachu is a LiveKit Agents voice assistant with Gemini Live speech, native Playwright browser control, local file and application control, and read-only Gmail and Google Calendar access.
